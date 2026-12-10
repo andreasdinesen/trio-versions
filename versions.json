@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-10",
   "tools": {
     "triohelper": "1.68",
     "kaldsanalyse": "1.10.0",
@@ -10,7 +10,7 @@
     "agentap": "1.8.0",
     "tvp": "1.11.0",
     "aukonverter": "2.5.0",
-    "licenses": "1.10.0",
+    "licenses": "1.11.0",
     "anonymizer": "1.15.1",
     "wallboard": "1.18.2"
   }
