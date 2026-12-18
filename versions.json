@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-18",
   "tools": {
     "triohelper": "1.68",
-    "kaldsanalyse": "1.10.0",
+    "kaldsanalyse": "1.11.0",
     "agentlog": "1.24.0",
     "interaction": "1.56",
     "agentqp": "1.12.0",
